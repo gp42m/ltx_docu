@@ -58,11 +58,13 @@ Der Fokus liegt auf einem **modularen Baukastensystem** mit klar definierten Har
 | 1790 | 2-Zoll / Midi | ohne Funk | Modem optional nachrüstbar |
 | 1800 | BoPla | LTE Cat1 / 2G | 48 Messkanaele |
 | 1801 | BoPla | LTE Cat1 / 2G | technisch wie Typ1800, aber 90 Messkanaele; eigene Firmware erforderlich |
-| 1810 | BoPla | LTE-M / NB / 2G | — |
+| 1810 | BoPla | LTE-M / NB / 2G | 48 Messkanaele |
+| 1811 | BoPla | LTE-M / NB / 2G | technisch wie Typ1810, aber 90 Messkanaele; eigene Firmware erforderlich |
 | 1820 | BoPla | LoRa EU868 | — |
 | 1830 | BoPla | LoRa GLOBAL | max. 20 dBm, nur zur Info |
 | 1850 | BoPla | LTE-450 Cat1 / 2G | 450 MHz, nur zur Info |
-| 1890 | BoPla | ohne Funk | Modem optional nachrüstbar |
+| 1890 | BoPla | ohne Funk | Modem optional nachrüstbar, 48 Messkanaele |
+| 1891 | BoPla | ohne Funk | technisch wie Typ1890, aber 90 Messkanaele; eigene Firmware erforderlich |
 
 
 
@@ -197,7 +199,7 @@ Verschlüsselung erzeugt Daten-Overhead. Hier eine Zusammenstellung mit Vergleic
   
 
 - **Quectel BG600L-M3** – LTE-M / NB1 / NB2 + 2G-Fallback
-  → Im Typ1500 direkt integriert; als Shield für Typ1510 und Typ1810
+  → Im Typ1500 direkt integriert; als Shield für Typ1510, Typ1810 und Typ1811
 
 ### 2.6 GNSS (Positionierung)
 
@@ -294,11 +296,13 @@ Die Platine stellt eine hochgesteppte SDI-12-Spannung von **9,6 V** bereit.
 
 | Typ | Funk |
 |---|---|
-| Typ1890 | Logger ohne Funk - Modem optional nachrüstbar|
+| Typ1890 | Logger ohne Funk - Modem optional nachrüstbar, 48 Messkanaele |
+| Typ1891 | Logger ohne Funk, 90 Messkanaele; Hardware wie Typ1890, eigene Firmware |
 | Typ1800 | LTE Cat1 / 2G, 48 Messkanaele |
 | Typ1801 | LTE Cat1 / 2G, 90 Messkanaele; Hardware wie Typ1800, eigene Firmware |
 | _Typ1850_ | _LTE-450 Cat1 / 2G (450 MHz)_ **nur zur Info**|
 | Typ1810 | LTE-M / NB / 2G, 48 Messkanaele |
+| Typ1811 | LTE-M / NB / 2G, 90 Messkanaele; Hardware wie Typ1810, eigene Firmware |
 | Typ1820 | LoRa EU868 |
 | _Typ1830_ | _LoRa GLOBAL mit max. 20 dBm Sendeleistung_ **nur zur Info**|
 
