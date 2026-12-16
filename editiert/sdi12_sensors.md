@@ -140,6 +140,7 @@ Robuste digitale Sensorkette für viele hochpräzise Temperatur- und Druckmessst
 - eingetauchte Sensoren IP68, Interface nur IP54
 - Messzeit typischerweise 1 bis 3 s; Ergebnisse werden in Gruppen von bis zu neun Werten übertragen
 - Versorgung: 3,6 bis 16 V, optional 2,8 bis 16 V
+- 2W-Sensoren können ohne SDI-12-Interface auch direkt am Logger [miniBlue 2W (Typ 3001)](ltx_typen/LTX_T30xx_miniBlue.MD#miniblue-2w-typ-3001) betrieben werden.
 - [Datenblatt (PDF)](https://joembedded.de/x3/ltx_firmware/Open-SDI12-Blue-Sensors/0410_W2_Wire/osx_2wire.pdf)
 - [Firmware Typ 410](https://joembedded.de/x3/ltx_firmware/Open-SDI12-Blue-Sensors/0410_W2_Wire/firmware_0410_W2_Wire_2v3.sec)
 

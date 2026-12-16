@@ -65,6 +65,11 @@ Der Fokus liegt auf einem **modularen Baukastensystem** mit klar definierten Har
 | 1850 | BoPla | LTE-450 Cat1 / 2G | 450 MHz, nur zur Info |
 | 1890 | BoPla | ohne Funk | Modem optional nachrüstbar, 48 Messkanaele |
 | 1891 | BoPla | ohne Funk | technisch wie Typ1890, aber 90 Messkanaele; eigene Firmware erforderlich |
+| 3000 | miniBlue | ohne Funk (BLE) | I²C/UART-Sensorik, kein SDI-12 |
+| 3001 | miniBlue | ohne Funk (BLE) | 2W-Sensorik, kein SDI-12 |
+| 3010 | miniBlue Flat | ohne Funk (BLE) | Temperatur/Feuchte, Knopfzelle |
+
+Die miniBlue-Typen 3000, 3001 und 3010 sind kompakte Logger ohne SDI-12-Schnittstelle; Details im [miniBlue-Datenblatt](LTX_T30xx_miniBlue.MD).
 
 
 

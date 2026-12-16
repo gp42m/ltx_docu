@@ -17,6 +17,7 @@
     - [Beispiele](#beispiele)
     - [Wichtige Parameter für Funkbetrieb](#wichtige-parameter-für-funkbetrieb)
   - [Gruppe: Kein Modem](#gruppe-kein-modem)
+    - [2W-Kommandos (nur Typ 3001)](#2w-kommandos-nur-typ-3001)
   - [Gruppe: Mobilfunk-Modem](#gruppe-mobilfunk-modem)
     - [Mobilfunk-Kommandos](#mobilfunk-kommandos)
     - [Mobilfunk-Downlink-Kommandos](#mobilfunk-downlink-kommandos)
@@ -52,11 +53,11 @@ Viele der Kommandos können aber auch von remote geschickt werden, z.B. über Lo
 ### relevante Gerätetypen
 
 Diese **Referenz** beschreibt die Kommandos für LTX-Logger der Typen 1500 bis
-3000, getrennt nach:
+3010, getrennt nach:
 
 | Gruppe | DEVICE_TYP | Modem |
 |---|---:|---|
-| Kein Modem | 2000, 3000 | kein Internet-/LoRa-Modem |
+| Kein Modem | 2000, 3000, 3001, 3010 | kein Internet-/LoRa-Modem |
 | Mobilfunk-Modem | 1500, 1700, 1750, 1800, 1801, 1850 | Quectel/BG/EG, `DEVICE_HAS_INTERNET` |
 | LoRa-Modem | 1720, 1820, 2100 | LoRaWAN, `DEVICE_HAS_LORA` |
 
@@ -216,7 +217,7 @@ Werte fachlich vorsehen.
 
 ## Gruppe: Kein Modem
 
-Betroffene Typen in diesem Dokument: `DEVICE_TYP` 2000 und 3000.
+Betroffene Typen in diesem Dokument: `DEVICE_TYP` 2000, 3000, 3001 und 3010.
 
 Verfügbar sind die allgemeinen BLE-, Datei-, Mess-, SDI-12- und
 Parameterkommandos. Nicht verfügbar sind alle Modemkommandos:
@@ -237,6 +238,36 @@ xi0x*1800 0MC
 xWrite
 n
 ```
+
+### 2W-Kommandos (nur Typ 3001)
+
+Diese Kommandos gibt es nur beim Logger-Typ 3001 (miniBlue 2W). Sie werden in der BlueShell oder an der lokalen Kommandozeile eingegeben.
+
+| Kommando | Funktion |
+|---|---|
+| `ts` | 2W-Bus durchsuchen, gefundene Sensoren nach Position sortiert auflisten (Index, Adresse, Typ, Position) und einmal messen. Kann bei vielen Sensoren bis zu 2 Minuten dauern. |
+| `tm` | Die beim letzten `ts` gefundenen Sensoren erneut messen, ohne neuen Scan |
+| `tw` | Messkanäle aus dem letzten `ts` anlegen und dauerhaft speichern, danach die gespeicherte Liste wie bei `ti` anzeigen. Ersetzt **alle** bisherigen Messkanäle. |
+| `ti` | Gespeicherte Sensorliste und Einstellungen anzeigen |
+| `tp<idx>,<pos>` | Position `<pos>` in den Sensor mit Index `<idx>` aus dem letzten `ts` schreiben, danach Kontrollmessung |
+| `tr` / `tr0` / `tr1` | Sortierrichtung anzeigen bzw. setzen: `0` aufsteigend (Standard), `1` absteigend |
+| `tx` / `tx<µs>` | Zusätzliche Wartezeit im 2W-Protokoll anzeigen bzw. setzen, z. B. für lange Leitungen; Standard 300 µs, zulässig unter 1500 µs |
+
+Hinweise:
+
+- Ein zusätzlicher oder getauschter Sensor wird erst gemessen, nachdem `ts` und `tw` erneut ausgeführt wurden.
+- Nach `tp` übernimmt erst ein erneutes `ts` und `tw` die neue Reihenfolge in die Messkanäle.
+- Die Einstellungen von `tr` und `tx` werden mit `tw` gespeichert.
+
+Beispiel Erstinbetriebnahme:
+
+```text
+ts
+tw
+e
+```
+
+Ablauf und Hinweise: [miniBlue-Datenblatt, Kurz-Inbetriebnahme](../ltx_typen/LTX_T30xx_miniBlue.MD#kurz-inbetriebnahme).
 
 ## Gruppe: Mobilfunk-Modem
 
@@ -433,6 +464,7 @@ der bevorzugte Weg; komplette Dateien sind für LoRa normalerweise zu groß.
 | `#...` | nein | 1:1-Mobilfunkterminal | `#lo` LoRa-Terminal |
 | `m`, `M`, `?`, `%`, `$` | nein | ja | nein |
 | `q`, `g`, `k` | nein | optional GPS/QLBS | nein |
+| `ts`, `tm`, `tw`, `ti`, `tp`, `tr`, `tx` | nur Typ 3001 | nein | nein |
 | Datei-BLE `P/N/G/L/D/v/V/X/Y` | ja | ja | ja |
 
 ## Datei- und Speicherkommandos über BLE

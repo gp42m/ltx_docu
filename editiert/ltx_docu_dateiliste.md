@@ -13,7 +13,7 @@ Einstiegsdokument für die LTX-Logger-Dokumentation. Alle inhaltlichen Dokumente
 ## Gerätetypen und Hardware
 
 ### [logger_Zusammenfassung.md](ltx_typen/logger_Zusammenfassung.md)
-Übersicht aller LTX-Logger-Varianten mit SDI-12-Unterstützung (Typen 1500–3000).
+Übersicht aller LTX-Logger-Varianten mit SDI-12-Unterstützung (Typen 1500–3010).
 Beschreibt verfügbare Mobilfunk- und Funktechnologien (LTE Cat1, LTE-M, NB-IoT, LoRa EU868), Hardware-Baukästen („BoPla"-Trägerplatine, „2-Zoll"-Logger), Energiebetrachtungen sowie eine Jahresbetrieb-Beispielberechnung.
 
 ### [firmware_uebersicht.md](ltx_typen/firmware_uebersicht.md)
@@ -26,6 +26,10 @@ Beschreibt vor allem das kompakte 2-Zoll-Rundgehäuse, die Versorgung mit einer 
 ### [LTX_T1820_LoRaWAN.MD](ltx_typen/LTX_T1820_LoRaWAN.MD)
 Kurz-Datenblatt für den SDI-12-Datenlogger LTX Typ 1820 mit LoRaWAN EU868.
 Beschreibt vor allem das größere Polycarbonatgehäuse, AA-/D-Zellen- und externe Versorgung mit Backup-Möglichkeit, Speicher, Laufzeitplanung und die gerätespezifischen Basisparameter. Enthält außerdem eine kompakte Abgrenzung zum Typ 1720 und verweist für die Software-Inbetriebnahme auf das LoRaWAN-How-to.
+
+### [LTX_T30xx_miniBlue.MD](ltx_typen/LTX_T30xx_miniBlue.MD)
+Kurz-Datenblatt für die kompakten miniBlue-Logger ohne Funkmodem: Typ 3000 (I²C/UART), Typ 3001 (2W-Sensorik) und Typ 3010 (Flachversion mit Knopfzelle).
+Beschreibt Varianten, technische Daten, Batterie und Temperaturbereich, die Kurz-Inbetriebnahme des Typs 3001 mit `ts` und `tw`, Energie und Laufzeit sowie den Sensor des Typs 3010.
 
 ---
 
@@ -62,7 +66,7 @@ Verbindungsverwaltung, Dateioperationen (`.get`, `.put`, `.fput`, `.del`, `.firm
 ## Kommandos
 
 ### [LTX_Kommandos.md](ltx_kommandos/LTX_Kommandos.md)
-Vollständige Kommando-Referenz für alle LTX-Logger der Typen 1500–3000.
+Vollständige Kommando-Referenz für alle LTX-Logger der Typen 1500–3010.
 Behandelt alle Kommunikationswege (BLE, UART, Mobilfunk-Downlink, LoRa-Downlink), allgemeine BLE-Kommandos, Datei- und Speicherkommandos, das Parameterkommando `x...`/`xWrite`, SDI-12-Kommandos sowie die modemspezifischen Kommandos für Mobilfunk- und LoRa-Geräte.
 
 ---
@@ -146,6 +150,7 @@ Liste der vom Logger uebertragenen Mobilfunk-Metadaten (`mcc`, `net`, `lac`, `ci
 | [firmware_uebersicht.md](ltx_typen/firmware_uebersicht.md) | Firmware-Ablage, Web-Mirror, Typ 1800/1801 | Service, Firmware-Update |
 | [LTX_T1720_LoRaWAN.MD](ltx_typen/LTX_T1720_LoRaWAN.MD) | Typ-1720-Datenblatt, LoRaWAN, Energieversorgung | Geräteauswahl, LoRa-Projekte |
 | [LTX_T1820_LoRaWAN.MD](ltx_typen/LTX_T1820_LoRaWAN.MD) | Typ-1820-Datenblatt, flexible Energieversorgung, Gehäuse | Geräteauswahl, LoRa-Projekte |
+| [LTX_T30xx_miniBlue.MD](ltx_typen/LTX_T30xx_miniBlue.MD) | miniBlue Typ 3000/3001/3010, 2W-Inbetriebnahme, Energie | Geräteauswahl, Inbetriebnahme |
 | [sdi12_sensors.md](sdi12_sensors.md) | Open-SDI12-Blue-Sensoren, Interfaces und Datenblätter | Sensorwahl, Planung, Inbetriebnahme |
 | [blx_commands.md](blx_dashboard/blx_commands.md) | BLX Dashboard SysCommands, Store, Dateioperationen | BLE-App-Nutzung, Inbetriebnahme |
 | [LTX_Kommandos.md](ltx_kommandos/LTX_Kommandos.md) | Alle Kommandos (BLE, UART, LoRa, Mobilfunk) | Integration, Service |

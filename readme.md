@@ -2,7 +2,7 @@
 
 # LTX-Logger – Dokumentation
 
-Technische Dokumentation für die LTX-Datenlogger-Serie (Typen 1500–3000) mit SDI-12-Unterstützung und optionaler Kommunikation über BLE, LTE, LTE-M, NB-IoT und LoRaWAN.
+Technische Dokumentation für die LTX-Datenlogger-Serie (Typen 1500–3010) mit SDI-12-Unterstützung und optionaler Kommunikation über BLE, LTE, LTE-M, NB-IoT und LoRaWAN.
 
 **Vollständige Dateiübersicht:** [editiert/ltx_docu_dateiliste.md](./editiert/ltx_docu_dateiliste.md)
 
@@ -15,6 +15,7 @@ Technische Dokumentation für die LTX-Datenlogger-Serie (Typen 1500–3000) mit 
 | [logger_Zusammenfassung.md](./editiert/ltx_typen/logger_Zusammenfassung.md) | Gerätetypen, Hardware, Funkoptionen |
 | [firmware_uebersicht.md](./editiert/ltx_typen/firmware_uebersicht.md) | Firmware-Ablage, Web-Mirror und Typ-1800/1801-Firmware |
 | [LTX_T1720_LoRaWAN.MD](./editiert/ltx_typen/LTX_T1720_LoRaWAN.MD) | Datenblatt LTX Typ 1720 mit LoRaWAN |
+| [LTX_T30xx_miniBlue.MD](./editiert/ltx_typen/LTX_T30xx_miniBlue.MD) | Datenblatt miniBlue Typ 3000, 3001 (2W) und 3010 |
 | [ltx_lorawan_howto.md](./editiert/ltx_lorawan_howto/ltx_lorawan_howto.md) | LoRaWAN-Inbetriebnahme mit TTN oder ChirpStack und LTX Microcloud |
 | [sdi12_sensors.md](./editiert/sdi12_sensors.md) | Aktuelle Open-SDI12-Blue-Sensoren, Interfaces, Datenblätter und Sensor-Firmware |
 | [blx_commands.md](./editiert/blx_dashboard/blx_commands.md) | BLX Dashboard – SysCommands, BLE-App |
